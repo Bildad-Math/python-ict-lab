@@ -1,0 +1,13 @@
+id,location,status,note,updated
+PC-01,Lab A,working,Reimaged 2026-05,2026-08-01
+PC-02,Lab A,working,,2026-07-20
+PC-03,Lab A,faulty,No POST - suspected PSU,2026-08-12
+PC-04,Lab A,working,Replaced VGA cable,2026-08-15
+PC-05,Lab A,maintenance,Dust clean and thermal paste,2026-08-18
+PC-06,Lab A,working,,2026-06-30
+PC-07,Lab B,working,New keyboard,2026-08-04
+PC-08,Lab B,faulty,Broken RJ45 socket,2026-08-10
+PC-09,Lab B,working,,2026-07-11
+PC-10,Lab B,working,RAM upgraded to 8GB,2026-07-28
+PC-11,Lab B,maintenance,Windows updates pending,2026-08-19
+PC-12,Staff desk,working,Admin machine,2026-08-01
